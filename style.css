@@ -127,9 +127,9 @@ button {
   gap:9px
 }
 .language-toggle {
-  min-width:40px;
+  min-width:68px;
   height:40px;
-  padding:0 8px;
+  padding:0 10px;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -145,14 +145,22 @@ button {
   transform:translateY(-2px);
   border-color:var(--accent)
 }
-.language-toggle span:first-child {
-  font-size:1rem;
-  line-height:1
+.language-toggle:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:3px
+}
+.language-flag {
+  display:block;
+  width:22px;
+  height:15px;
+  object-fit:cover;
+  border-radius:2px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.2)
 }
 .language-code {
   font-size:.65rem;
   font-weight:800;
-  letter-spacing:.04em
+  letter-spacing:.07em
 }
 .theme-toggle {
   width:40px;

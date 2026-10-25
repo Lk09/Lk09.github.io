@@ -161,10 +161,11 @@
       });
     });
     if (languageButton) {
-      languageButton.querySelector('[aria-hidden="true"]').textContent = toEnglish ? '🇵🇹' : '🇬🇧';
+      languageButton.querySelector('.language-flag').src = toEnglish ? 'images/flag-pt.svg' : 'images/flag-uk.svg';
       languageButton.querySelector('.language-code').textContent = toEnglish ? 'PT' : 'EN';
-      languageButton.title = toEnglish ? 'Português' : 'English';
+      languageButton.title = toEnglish ? 'Switch to Portuguese' : 'Mudar para inglês';
       languageButton.setAttribute('aria-label', toEnglish ? 'Switch language to Portuguese' : 'Mudar idioma para inglês');
+      languageButton.setAttribute('aria-pressed', String(toEnglish));
     }
     const categoryNames = toEnglish ? { all: 'projects', web: 'web projects', apps: 'applications' } : { all: 'projetos', web: 'projetos web', apps: 'aplicações' };
     filters.forEach((button) => {
